@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Wuchang Fallen Feathers Trainer** for Windows.
 
 <p align="center">
-  <a href="https://wuchangfallenfeatherstrainer.nexustool.fun/">
+  <a href="https://wuchangfallenfeatherstrainer.moltora.com/">
     <img src="https://img.shields.io/badge/Download-Wuchang%20Fallen%20Feathers%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Wuchang Fallen Feathers Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[wuchangfallenfeatherstrainer.nexustool.fun](https://wuchangfallenfeatherstrainer.nexustool.fun/)** |
-| **Full URL** | `https://wuchangfallenfeatherstrainer.nexustool.fun/` |
+| **Direct link** | **[wuchangfallenfeatherstrainer.moltora.com](https://wuchangfallenfeatherstrainer.moltora.com/)** |
+| **Full URL** | `https://wuchangfallenfeatherstrainer.moltora.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — wuchangfallenfeatherstrainer.nexustool.fun](https://wuchangfallenfeatherstrainer.nexustool.fun/)** (link above)
+1. Click **[Download — wuchangfallenfeatherstrainer.moltora.com](https://wuchangfallenfeatherstrainer.moltora.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://wuchangfallenfeatherstrainer.nexustool.fun/"><strong>⬇ Download Wuchang Fallen Feathers Trainer now</strong></a></p>
+<p align="center"><a href="https://wuchangfallenfeatherstrainer.moltora.com/"><strong>⬇ Download Wuchang Fallen Feathers Trainer now</strong></a></p>
 
 ---
 
